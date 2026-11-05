@@ -130,7 +130,7 @@ Nunca exponha credenciais de banco de dados, chaves de API ou tokens em arquivos
 
 ## Autor
 
-**João Batista da Silva Neto**
+**João Batista Neto**
 Front-end Lead & Scrum Master
 
 - GitHub: [@joaobatis1a](https://github.com/joaobatis1a)
