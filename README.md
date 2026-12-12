@@ -7,7 +7,7 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)](https://www.mongodb.com)
 
-> **Projeto acadêmico desenvolvido em equipe (5 pessoas), 1º lugar na banca avaliadora da UNIFAFIRE.**
+> **Projeto acadêmico desenvolvido em equipe (5 pessoas), 1º lugar como melhor proposta na banca avaliadora da UNIFAFIRE.**
 > Minha atuação: liderei o front-end e atuei como Scrum Master; refiz a interface inteira, com identidade visual, logo animada e as três áreas da plataforma.
 > Repositório original da equipe: [guifigueireedo/ponte-mvp](https://github.com/guifigueireedo/ponte-mvp)
 
