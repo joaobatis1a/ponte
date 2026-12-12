@@ -1,132 +1,120 @@
-# P.O.N.T.E.
+# PONTE
 
-**Plataforma de oportunidades para jovens talentos** · FastAPI · MongoDB
+**Plataforma que transforma o que jovens já sabem fazer em habilidades reconhecidas por empresas** · HTML · CSS · JavaScript · FastAPI
 
-[![Demo](https://img.shields.io/badge/demo-online-F97316?style=flat-square)](https://ponte-demo.vercel.app)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org)
+[![Site no ar](https://img.shields.io/badge/site-online-FBBF24?style=flat-square)](https://ponte-demo.vercel.app)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)](https://www.mongodb.com)
 
-> **Projeto acadêmico desenvolvido em equipe (5 pessoas), 1º lugar como melhor proposta de software na UNIFAFIRE.**
-> Minha atuação: Front-end Lead & Scrum Master.
+> **Projeto acadêmico desenvolvido em equipe (5 pessoas), 1º lugar na banca avaliadora da UNIFAFIRE.**
+> Minha atuação: liderei o front-end e atuei como Scrum Master; refiz a interface inteira, com identidade visual, logo animada e as três áreas da plataforma.
 > Repositório original da equipe: [guifigueireedo/ponte-mvp](https://github.com/guifigueireedo/ponte-mvp)
 
-Conecta jovens a desafios profissionais reais, ajudando a transformar experiências do dia a dia em habilidades reconhecidas, com apoio do "Manguelito", um assistente de IA que extrai skills a partir de conversas.
+O PONTE liga jovens de Pernambuco a desafios curtos publicados por empresas do bairro. O jovem conta o que faz no dia a dia para o Manguelito, um caranguejo assistente, e descobre que aquilo já é habilidade. Cada desafio entregue vira experiência no Ponte Pass, um currículo que a empresa consegue conferir.
 
-🔗 **Demo (somente frontend):** [ponte-demo.vercel.app](https://ponte-demo.vercel.app)
+🔗 **Site no ar:** [ponte-demo.vercel.app](https://ponte-demo.vercel.app)
 
-![Captura de tela do P.O.N.T.E.](docs/img/preview.png)
+![Painel do jovem no PONTE, com nível, conversa com o Manguelito e desafios, no computador e no celular](docs/img/preview.png)
 
-## 🧱 Estrutura do projeto
+## Sobre
 
-```
-ponte-main/
-├── backend/     → API em Python + FastAPI + MongoDB (Beanie/Motor)
-└── frontend/    → Interface web em HTML, CSS e JavaScript puro
-```
+- Três contas com área própria: Jovem (laranja), Empresa (azul) e Gestor (verde).
+- 19 telas, contando a entrada e as páginas de perfil de cada conta.
+- Jovem: painel com nível e sequência de dias, 8 desafios com filtro por trilha, conversa com o Manguelito e o Ponte Pass com frente e verso.
+- Empresa: painel com funil por período, estúdio para publicar desafio, aprovação de entregas e busca de talentos.
+- Gestor: mapa com 9 bairros, fila de empresas para aprovar, revisão de desafios antes de irem ao ar e relatório que pode ser copiado ou impresso.
+- Um desafio liberado pelo gestor aparece na hora para o jovem.
 
-## 🛠️ Tecnologias usadas
+## Decisões de design
 
-**Backend**
-- 🐍 Python 3
-- ⚡ FastAPI + Uvicorn
-- 🍃 MongoDB (via Motor + Beanie ODM)
-- 🔐 bcrypt (hash de senha)
-- 🤖 Groq API (chat com IA, modelo `llama-3.1-8b-instant` por padrão)
+- **Identidade:** paleta "Frevo" (chocolate, creme, laranja, amarelo, verde, azul e rosa), com Bagel Fat One nos títulos e Onest no texto.
+- **Mascote:** o Manguelito é um SVG com pernas e pinças separadas, que andam, piscam e reagem à conversa.
+- **Movimento:** cada conta entra com uma transição própria; a do gestor faz a água do mangue subir e o caranguejo pular para fora.
+- **Texturas:** ondas de mangue que correm devagar no fundo dos cards escuros e da área bege.
+- **Acessibilidade:** foco visível no teclado e animações reduzidas quando o sistema pede menos movimento.
 
-**Frontend**
-- 🌐 HTML5
-- 🎨 CSS3
-- ⚡ JavaScript (puro, sem framework)
+## Stack
 
-## 📡 Endpoints da API
+- **[HTML](https://developer.mozilla.org/docs/Web/HTML), [CSS](https://developer.mozilla.org/docs/Web/CSS) e [JavaScript](https://developer.mozilla.org/docs/Web/JavaScript)**: o site inteiro, como uma SPA com rotas por hash. Sem framework e sem build.
+- **[Web Animations API](https://developer.mozilla.org/docs/Web/API/Web_Animations_API)**: transições entre contas, pulos do caranguejo e confete.
+- **[Google Fonts](https://fonts.google.com)**: Bagel Fat One e Onest.
+- **[FastAPI](https://fastapi.tiangolo.com)** com **[MongoDB](https://www.mongodb.com)** (Motor e Beanie): API da equipe, com cadastro, login, feed de desafios, perfil e chat com IA pela [Groq](https://console.groq.com).
 
-| Recurso | Método | Rota |
-|---|---|---|
-| Auth | POST | `/auth/cadastro/jovem` |
-| Auth | POST | `/auth/login` |
-| Chat (Manguelito) | POST | `/chat/mensagem` |
-| Feed | GET | `/feed/desafios` |
-| Feed | GET | `/feed/desafios/{desafio_id}` |
-| Feed | POST | `/feed/submissao` |
-| Feed | DELETE | `/feed/submissao/{submissao_id}` |
-| Feed | POST | `/feed/desafios/{desafio_id}/aceitar` |
-| Feed | GET | `/feed/desafios/{desafio_id}/status` |
-| Perfil | GET | `/profile/{jovem_id}` |
-| Perfil | POST | `/profile/{jovem_id}/skills` |
+O site usa dados de exemplo no navegador e ainda não chama a API.
 
-## 🚀 Como rodar o projeto localmente
+## Requisitos
 
-### Pré-requisitos
-- Python 3.10+
-- Uma instância do MongoDB (local ou Atlas)
-- Uma chave de API da [Groq](https://console.groq.com) (grátis)
+- Para o site: só um navegador atual. Python 3 serve a pasta localmente.
+- Para a API: Python 3.10 ou mais recente, uma instância do MongoDB e uma chave da Groq.
 
-### 1. Configurar o ambiente
-
-Crie um arquivo `.env` **na raiz do projeto** (mesma pasta onde estão `frontend/` e `backend/`):
+## Como rodar localmente
 
 ```bash
-MONGODB_URL=mongodb+srv://SEU_USUARIO:SUA_SENHA@SEU_CLUSTER.mongodb.net/
+git clone https://github.com/joaobatis1a/ponte.git
+cd ponte/frontend
+python -m http.server 5500
+```
+
+Acesse `http://localhost:5500` e escolha uma das três contas. No macOS e no Linux, troque `python` por `python3` se for preciso.
+
+Para subir a API, crie um `.env` na raiz do projeto:
+
+```bash
+MONGODB_URL=mongodb+srv://USUARIO:SENHA@CLUSTER.mongodb.net/
 DATABASE_NAME=ponte-mvp
 GROQ_API_KEY=sua_chave_da_groq
 GROQ_MODEL=llama-3.1-8b-instant
 ```
 
-⚠️ Sem `MONGODB_URL` preenchida, o backend não sobe (o `app.py` lança um erro de propósito).
-
-⚠️ **Importante:** nunca deixe esse `.env` versionado no Git com credenciais reais (já está no `.gitignore`).
-
-### 2. Rodar o backend
-
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
+python -m venv .venv
+.venv\Scripts\activate          # macOS e Linux: source .venv/bin/activate
 pip install -r backend/requirements.txt
 uvicorn backend.app:app --reload
 ```
 
-O servidor sobe em `http://localhost:8000`. Documentação automática (Swagger) em `http://localhost:8000/docs`.
+A API sobe em `http://localhost:8000`, com a documentação em `http://localhost:8000/docs`. Sem `MONGODB_URL`, ela não inicia. O `.env` já está no `.gitignore`.
 
-### 3. Rodar o frontend
+## Build / deploy
 
-O frontend é HTML/CSS/JS puro, não precisa de build. Basta servir a pasta `frontend/`:
+Não há build. O site é publicado na Vercel com **Root Directory** `frontend`, preset **Other** e sem comando de build.
 
-```bash
-cd frontend
-python3 -m http.server 5500
+## Estrutura
+
+```
+ponte/
+├── frontend/          # site (SPA em HTML, CSS e JavaScript)
+│   ├── index.html     # ponto de entrada
+│   ├── app.js         # rotas, telas das três contas e dados de exemplo
+│   ├── styles.css     # tema, componentes e animações
+│   ├── logo.js        # SVG do Manguelito com pernas e pinças separadas
+│   ├── icons.js       # ícones em SVG
+│   └── assets/        # logo em SVG (favicon)
+├── backend/           # API em FastAPI
+│   ├── routes/        # auth, chat, feed e profile
+│   ├── services/      # regras de negócio e motor de IA
+│   ├── models/        # modelos do MongoDB (Beanie)
+│   └── prompts/       # prompts do Manguelito
+└── docs/img/          # captura do README
 ```
 
-Depois acesse `http://localhost:5500`.
+## Status do desenvolvimento
 
-⚠️ **Atenção:** hoje as páginas do frontend (`index.html`, `login.html`, `cadastro.html`, `feed.html`, `chat.html`, etc.) ainda **não fazem chamadas `fetch` para a API**. É uma interface navegável, mas as ações (login, cadastro, chat, feed) ainda não estão conectadas ao backend.
+- ✅ Interface das três contas, com dados de exemplo
+- ✅ API com cadastro, login, feed, perfil e chat
+- 🚧 Ligação do site com a API
 
-## 🌐 Deploy no Vercel (somente frontend)
+## Créditos
 
-Como o frontend é 100% estático, dá pra publicar uma demo visual rapidinho:
+Pessoas com commits no repositório da equipe, com o nome como aparece no histórico:
 
-1. Suba este repositório para o GitHub.
-2. No Vercel, importe o repositório normalmente.
-3. Em **Framework Preset**, deixe **Other**.
-4. Em **Root Directory**, selecione a pasta `frontend`.
-5. Não defina Build Command nem Output Directory, deixe em branco.
-6. Deploy.
-
-**O que funciona:** navegação entre as páginas, layout, estilos e responsividade.
-**O que NÃO funciona:** login, cadastro, chat e feed (dependem da API, que ainda não está conectada nem publicada).
-
-## 🔧 Para uma demo 100% funcional (com backend)
-
-Seria necessário:
-
-1. Hospedar o backend FastAPI em um serviço compatível com processos "always on" (Render, Railway, Fly.io; o Vercel não é ideal aqui, por causa da conexão persistente com o MongoDB na inicialização).
-2. Hospedar o banco MongoDB (ex: MongoDB Atlas, tem plano grátis).
-3. Configurar `MONGODB_URL` e `GROQ_API_KEY` como variáveis de ambiente no serviço escolhido.
-4. Implementar as chamadas `fetch` no frontend, apontando para a URL pública do backend.
-
-## 🔒 Segurança
-
-Nunca exponha credenciais de banco de dados, chaves de API ou tokens em arquivos versionados no Git. Use sempre um `.env` (já ignorado pelo Git neste projeto).
+- **João Batista Neto** (joaobatis1a): front-end, Scrum Master e a nova interface
+- **Arthur Figueiredo**: integração, merges das sprints e ajustes no back-end
+- **guiaraujo**: modelos, serviços e rotas do back-end
+- **Pedro Bezerra Velôso**: rotas de chat, perfil e feed
+- **anabeatrizlsf**: primeiras telas de login, cadastro, chat e submissão
+- **enrico-rns06**: integração do front com a API em JavaScript
 
 ## Autor
 
@@ -136,3 +124,7 @@ Front-end Lead & Scrum Master
 - GitHub: [@joaobatis1a](https://github.com/joaobatis1a)
 - LinkedIn: [joao-batista-silva-neto](https://linkedin.com/in/joao-batista-silva-neto)
 - E-mail: [profissionalba1is1a@gmail.com](mailto:profissionalba1is1a@gmail.com)
+
+## Licença
+
+Projeto acadêmico sem licença de uso aberta: todos os direitos pertencem aos autores.
