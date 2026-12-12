@@ -5,7 +5,7 @@
 [![Site no ar](https://img.shields.io/badge/site-online-FBBF24?style=flat-square)](https://ponte-demo.vercel.app)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
-[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)](https://www.mongodb.com)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-3675B8?style=flat-square)](LICENSE)
 
 > **Projeto acadêmico desenvolvido em equipe (5 pessoas), 1º lugar como melhor proposta na banca avaliadora da UNIFAFIRE.**
 > Minha atuação: liderei o front-end e atuei como Scrum Master; refiz a interface inteira, com identidade visual, logo animada e as três áreas da plataforma.
@@ -127,4 +127,4 @@ Front-end Lead & Scrum Master
 
 ## Licença
 
-Projeto acadêmico sem licença de uso aberta: todos os direitos pertencem aos autores.
+Distribuído sob a licença MIT. Veja [LICENSE](LICENSE).
